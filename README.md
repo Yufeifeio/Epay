@@ -54,3 +54,4 @@
 ## 插件
 
 - `epusdt` 插件：[Epay-epusdt](https://github.com/Yufeifeio/Epay-epusdt)
+- `stapleport` 插件：[Stapleport Collect](https://github.com/ZWJKFLC/epay-stapleport)（第三方，PHP 8.1+）。支持 BSC USDT 一单一地址，默认使用免费 USDSP 试付，测试单不入账。
